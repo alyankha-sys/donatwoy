@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WOYDONAT! — Donat Kekinian No 1 di Solo</title>
+  <meta name="description" content="WOYDONAT! Donat potong (6 slice donat bites) kekinian dengan 19 varian glaze & topping melimpah di Solo. Outlet UNS Jebres & UMS Laweyan." />
+  <link rel="icon" type="image/jpeg" href="images/logo-woydonat.jpg" />
+
+  <!-- Google Fonts: Fredoka (Playful Bold) & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- CHECKERBOARD TOP BORDER -->
+  <div class="checkerboard-bar"></div>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#beranda" class="brand-logo-wrap">
+        <img src="images/logo-woydonat.jpg" alt="Logo Woydonat Biru" class="nav-logo-img" />
+        <div class="brand-badge">
+          <span class="brand-text">WOYDONAT!</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#menyuu">Menyuu</a>
+        <a href="#cerita">Cerita Kami</a>
+        <a href="#review">Netizen Review</a>
+        <a href="#outlet">Outlet Solo</a>
+        <button class="btn-wa btn-sm open-order-modal">Order via WhatsApp</button>
+      </nav>
+
+      <button class="hamburger" id="hamburgerBtn" aria-label="Buka Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION (SUNBURST & POP PLAYFUL RETRO) -->
+    <section id="beranda" class="hero-section">
+      <div class="sunburst-bg"></div>
+      <div class="halftone-overlay"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="tag-pill-yellow">DONAT KEKINIAN NO 1 DI SOLO</div>
+          <h1>YANG MANIS<br/>BUAT JAJAN<br/>DONAT!</h1>
+          <p class="hero-desc">
+            Donat potong (6 <em>slice donat bites</em>) super empuk yang sudah terpotong 6 bagian siap hap dengan glaze lumer dan topping melimpah. Mulai dari <strong>9k</strong> aja, andalan biar hidup makin berwarna!
+          </p>
+          <div class="hero-cta-group">
+            <a href="#menyuu" class="btn-blue">Lihat Menyuu &darr;</a>
+            <button type="button" class="btn-wa open-order-modal">Pesan via WhatsApp</button>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-card-pop">
+            <span class="sticker-top">6 SLICE BITES!</span>
+            <img src="images/hero-donut.svg" alt="Woydonat 6 Potongan Slice Donat Bites Glaze Lumer" class="hero-donut-img" />
+            <div class="speech-bubble">Andalan biar hidup berwarna 😋</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENYUU SECTION (13 REGULAR + 6 SPECIAL TOPPING) -->
+    <section id="menyuu" class="menu-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="script-title">menyuu<span class="underline-swoosh"></span></h2>
+          <p>Klik varian donat potong favoritmu untuk langsung pesan via WhatsApp!</p>
+        </div>
+
+        <!-- Filter Tabs (SPA Interactive) -->
+        <div class="menu-tabs">
+          <button class="tab-btn active" data-filter="all">Semua Varian (19)</button>
+          <button class="tab-btn" data-filter="regular">Regular 9k &amp; Paket</button>
+          <button class="tab-btn" data-filter="special">Special Topping 11k</button>
+        </div>
+
+        <!-- REGULAR MENU GRID -->
+        <div class="menu-group" data-category="regular">
+          <h3 class="group-label">VARIAN REGULER (9K) &amp; PAKET GULA</h3>
+          <div class="donut-grid" id="regularGrid"></div>
+        </div>
+
+        <!-- SPECIAL TOPPING DIVIDER & GRID -->
+        <div class="menu-group" data-category="special">
+          <div class="special-divider">
+            <span class="line"></span>
+            <h3>special topping (11k)</h3>
+            <span class="line"></span>
+          </div>
+          <div class="donut-grid" id="specialGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STORY SECTION ("1,5 Tahun Yang Lalu...") -->
+    <section id="cerita" class="story-section">
+      <div class="container story-grid">
+        <div class="story-visual">
+          <div class="box-showcase">
+            <img src="images/donut-box.svg" alt="Kotak Isi 3 Donat Potong 6 Slice Woydonat" />
+          </div>
+        </div>
+
+        <div class="story-text">
+          <div class="story-brand-row">
+            <img src="images/logo-woydonat.jpg" alt="Logo Woydonat" class="story-logo-img" />
+            <div class="brand-badge-sm">WOYDONAT!</div>
+          </div>
+          <h2>1,5 Tahun Yang Lalu, Tidak Ada Seorang Pun Mendengar Nama Woydonat.</h2>
+          <p>
+            Berawal dari dapur sederhana di Solo dengan tekad bikin donat slice (6 <em>slice donat bites</em>) yang empuknya tahan lama, praktis sekali gigit, dan glaze-nya melimpah. Kini Woydonat hadir menemani mahasiswa dan warga Solo sebagai <strong>Donat Kekinian No 1 di Solo</strong>.
+          </p>
+          <div class="social-pills">
+            <a href="#" id="storyWaLink" target="_blank" rel="noopener" class="social-pill wa-pill">
+              WhatsApp Order: <strong>Chat Admin</strong>
+            </a>
+            <a href="https://instagram.com/woydonat" target="_blank" rel="noopener" class="social-pill">
+              Instagram: <strong>@woydonat</strong>
+            </a>
+            <a href="https://tiktok.com/@woydonat.solo" target="_blank" rel="noopener" class="social-pill">
+              TikTok: <strong>@woydonat.solo</strong>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NETIZEN REVIEW SECTION -->
+    <section id="review" class="review-section">
+      <div class="container">
+        <div class="section-header">
+          <div class="tag-pill-yellow">APA KATA MEREKA?</div>
+          <h2>NETIZEN REVIEW</h2>
+        </div>
+
+        <div class="review-grid">
+          <article class="review-card">
+            <div class="review-badge">NETIZEN 1.0</div>
+            <p>"Donat potong praktis banget dimakan bareng temen kos tanpa belepotan! Coksu sama Tiramiisu-nya lumer parah, harga mahasiswa banget."</p>
+            <strong>— Mahasiswa UNS, Jebres</strong>
+          </article>
+
+          <article class="review-card highlight-card">
+            <div class="review-badge badge-yellow">NETIZEN 2.0</div>
+            <p>"Donat bites paling rekomen di Solo! Adonannya empuk banget, Redvelvet &amp; Vanila Regal wajib masuk list jajan sore."</p>
+            <strong>— Anak Kampus UMS, Laweyan</strong>
+          </article>
+
+          <article class="review-card">
+            <div class="review-badge">NETIZEN 3.0</div>
+            <p>"Beli paket 25k isi 5 pcs donat gula buat acara buka bareng dan kumpul keluarga langsung ludes dalam 5 menit!"</p>
+            <strong>— Pelanggan Setia Solo</strong>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- OUTLET LOCATION & ORDER SECTION -->
+    <section id="outlet" class="outlet-section">
+      <div class="container">
+        <div class="section-header">
+          <div class="tag-pill-blue">MAMPIR YUK!</div>
+          <h2>LOKASI OUTLET SOLO</h2>
+        </div>
+
+        <div class="outlet-showcase-grid">
+          <!-- Foto Dokumentasi Lokasi Outlet -->
+          <div class="outlet-photo-card">
+            <span class="outlet-photo-badge">DOKUMENTASI OUTLET</span>
+            <img src="images/outlet-woydonat.jpg" alt="Stand Outlet Woydonat Donat Kekinian No 1 di Solo" class="outlet-photo-img" />
+            <div class="outlet-photo-caption">
+              <strong>Stand Resmi WOYDONAT! Solo</strong>
+              <span>Cari booth biru-putih motif papan catur bertuliskan "Donat kekinian no 1 di Solo"</span>
+            </div>
+          </div>
+
+          <!-- Daftar Lokasi Outlet -->
+          <div class="outlet-list-col">
+            <div class="outlet-card">
+              <span class="outlet-tag">OUTLET 01</span>
+              <h3>UNS, JEBRES</h3>
+              <p>Kawasan Kampus Universitas Sebelas Maret, Jebres, Surakarta.</p>
+              <a href="https://maps.app.goo.gl/9iEzWF75whHoxEPC7" target="_blank" rel="noopener" class="btn-blue">
+                Buka Google Maps &rarr;
+              </a>
+            </div>
+
+            <div class="outlet-card">
+              <span class="outlet-tag">OUTLET 02</span>
+              <h3>UMS, LAWEYAN</h3>
+              <p>Kawasan Kampus Universitas Muhammadiyah Surakarta, Laweyan, Surakarta.</p>
+              <a href="https://maps.app.goo.gl/Z4XwiCv7kY1VC1Jq5" target="_blank" rel="noopener" class="btn-blue">
+                Buka Google Maps &rarr;
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- CTA BANNER WHATSAPP -->
+        <div class="dm-banner">
+          <div>
+            <h3>Mau Order Cepat atau Tanya Stok Hari Ini?</h3>
+            <p>Pemesanan langsung dilayani melalui chat WhatsApp resmi kami dengan format pesanan otomatis.</p>
+          </div>
+          <button class="btn-wa open-order-modal">Pesan Sekarang via WhatsApp &rarr;</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand-wrap">
+        <img src="images/logo-woydonat.jpg" alt="Logo Woydonat" class="footer-logo-img" />
+        <div>
+          <div class="brand-badge-sm">WOYDONAT!</div>
+          <p>Donat Kekinian No 1 di Solo &bull; UNS Jebres &amp; UMS Laweyan</p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#" id="footerWaLink" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://instagram.com/woydonat" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://tiktok.com/@woydonat.solo" target="_blank" rel="noopener">TikTok</a>
+        <a href="#menyuu">Menyuu</a>
+      </div>
+    </div>
+    <div class="checkerboard-bar"></div>
+  </footer>
+
+  <!-- MODAL PEMESANAN (FORMAT OTOMATIS & ARAHKAN KE WHATSAPP) -->
+  <div class="modal-overlay" id="orderModal" aria-hidden="true">
+    <div class="modal-box">
+      <button class="modal-close" id="closeModalBtn" aria-label="Tutup">&times;</button>
+      <div class="modal-brand-row">
+        <img src="images/logo-woydonat.jpg" alt="Logo Woydonat" class="modal-logo-img" />
+        <div class="brand-badge-sm">WOYDONAT!</div>
+      </div>
+      <h3>Pesan via WhatsApp</h3>
+      <p class="modal-desc">Isi detail pesananmu di bawah. Klik tombol untuk langsung membuka chat <strong>WhatsApp WOYDONAT!</strong> dengan format pesanan otomatis.</p>
+
+      <form id="waOrderForm">
+        <label>
+          Nama Pemesan
+          <input type="text" id="custName" placeholder="Contoh: Rina" required />
+        </label>
+
+        <label>
+          Varian Donat Potong Pilihan
+          <select id="donutSelect"></select>
+        </label>
+
+        <label>
+          Jumlah (Pcs / Paket)
+          <input type="number" id="qtyInput" value="3" min="1" max="100" required />
+        </label>
+
+        <label>
+          Pilih Outlet Pengambilan
+          <select id="outletSelect">
+            <option value="Outlet UNS, Jebres">Outlet UNS, Jebres</option>
+            <option value="Outlet UMS, Laweyan">Outlet UMS, Laweyan</option>
+          </select>
+        </label>
+
+        <label>
+          Catatan Tambahan (Opsional)
+          <input type="text" id="custNote" placeholder="Contoh: Ambil jam 4 sore" />
+        </label>
+
+        <button type="submit" class="btn-wa btn-full">Kirim Pesanan ke WhatsApp &rarr;</button>
+      </form>
+      <p id="copyFeedback" class="copy-feedback"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
